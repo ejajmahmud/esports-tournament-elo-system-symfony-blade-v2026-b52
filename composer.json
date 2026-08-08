@@ -1,0 +1,8 @@
+{
+  "name": "enterprise/esports-tournament-elo-system-symfony-blade-v2026-b52",
+  "description": "Esports Live Streaming Tournament & ELO Rating System - PHP / Symfony 7 & Twig/Blade Template Engine",
+  "type": "project",
+  "require": {
+    "php": "^8.2"
+  }
+}
